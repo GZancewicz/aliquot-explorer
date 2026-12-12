@@ -324,6 +324,7 @@ function renderPresets() {
     btn.addEventListener('click', () => {
       els.inputStart.value = preset.n;
       runExploration();
+      els.classificationBanner.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
     els.presetsGrid.appendChild(btn);
   }
